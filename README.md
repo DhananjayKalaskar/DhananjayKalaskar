@@ -1,12 +1,12 @@
-<!-- Animated Top Wave Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dhananjay%20Kalaskar&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Unity%20XR%20Developer%20%7C%20AWS%20DevOps%20%26%20Cloud%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+  <h1>Hi 👋, I'm Dhananjay Kalaskar</h1>
+  <h3>Unity XR Developer | AWS DevOps & Cloud Engineer</h3>
 </div>
 
 <!-- Animated Typing Effect -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=4%2B+Years+IT+Experience+%7C+3%2B+Years+in+Unity+XR;Transitioning+into+AWS+DevOps+%26+Cloud+Engineering;Hands-on+with+AWS+EC2%2C+S3%2C+Docker+%26+Jenkins;C%23+%7C+Python+%7C+.NET+WinForms+%7C+Multiplayer+FPS" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=780&lines=4%2B+Years+IT+Experience+%7C+3%2B+Years+in+Unity+XR;Transitioning+into+AWS+DevOps+%26+Cloud+Engineering;Hands-on+with+AWS+EC2%2C+S3%2C+Docker+%26+Jenkins;C%23+%7C+Python+%7C+.NET+WinForms+%7C+Multiplayer+FPS" alt="Typing SVG" />
   </a>
 </p>
 
@@ -124,8 +124,3 @@
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
 </p>
-
-<!-- Animated Bottom Wave Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
-</div>
